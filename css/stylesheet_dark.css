@@ -1,7 +1,7 @@
 body {
-    background-color: #0f172a; /* Deep dark blue-grey background */
+    background-color: #0f172a;
     font-family: Arial, sans-serif;
-    color: #f1f5f9;            /* Bright light text */
+    color: #f1f5f9;
     /* margin-left:550px;
      margin-right:550p*x; */
     margin-left:29%;
@@ -38,10 +38,10 @@ a {
     justify-content: center;
     gap: 10px;
     flex-wrap: wrap;
-    margin-top: -35px;     /* Pulls the navigation up so it overlaps */
-    margin-bottom: 25px;   /* Space below the buttons before text starts */
-    position: relative;    /* Keeps the buttons clickable above the box */
-    z-index: 10;           /* Ensures buttons stay on top */
+    margin-top: -35px;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 10;
 }
 
 .button-yellow {
@@ -66,7 +66,7 @@ a {
 }
 
 .content {
-    background-color: #1e293b; /* Distinct dark card background */
+    background-color: #1e293b;
     padding: 28px;
     border-radius: 18px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
