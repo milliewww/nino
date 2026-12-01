@@ -2,8 +2,10 @@ body {
     background-color: #1b263b; 
     font-family: Arial, sans-serif;
     color: #333333;
-    margin-left:550px;
-    margin-right:550px;
+   /* margin-left:550px;
+    margin-right:550px; */
+    margin-left:29%;
+    margin-right:29%;
     padding: 20px;
     text-align: center;
 }
