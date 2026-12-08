@@ -3,6 +3,9 @@ body {
     margin: 0;
     padding: 20px;
     text-align: center;
+    animation-name: myAnimation;
+    animation-duration: 2s;
+
 }
 .big {
     font-size: 300px;
@@ -15,6 +18,14 @@ body {
 .lessbig {
     font-size: 50px;
 
+}
+
+
+@keyframes myAnimation {
+    0%   {background-color: red;}
+    25%  {background-color: yellow;}
+    50%  {background-color: yellow;}
+    100% {background-color: red;}
 }
 
 /*Dieses Stylesheet soll hässlich aussehen.*/
